@@ -3,6 +3,7 @@ import About from './components/About'
 import Footer from './components/Footer'
 import Home from './components/Home'
 import Navbar from './components/Navbar'
+import Projects from './components/Projects'
 
 const VIEW_TITLES = {
   home: 'Portfolio - Piotr Piasko',
@@ -52,21 +53,7 @@ function App() {
     }
 
     if (activeView === 'projects') {
-      return (
-        <>
-          <section className="page-intro">
-            <h2>Wybrane projekty</h2>
-          </section>
-          <section className="bento-section" aria-label="Lista projektów">
-            <div className="bento-card">
-              <div className="project-info">
-                <h3>Widok Projekty</h3>
-                <p>Sekcja przygotowana do przeniesienia kart projektów.</p>
-              </div>
-            </div>
-          </section>
-        </>
-      )
+      return <Projects />
     }
 
     return <Home onNavigate={handleNavigate} />
