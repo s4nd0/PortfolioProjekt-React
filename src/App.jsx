@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
+import About from './components/About'
 import Footer from './components/Footer'
+import Home from './components/Home'
 import Navbar from './components/Navbar'
 
 const VIEW_TITLES = {
@@ -46,24 +48,7 @@ function App() {
 
   const renderView = () => {
     if (activeView === 'about') {
-      return (
-        <>
-          <section className="page-intro">
-            <h2>O mnie</h2>
-          </section>
-          <section
-            className="bento-section projects-pair-grid"
-            aria-label="Informacje o mnie"
-          >
-            <div className="bento-card vertical-card">
-              <div className="project-info">
-                <h3>Widok O mnie</h3>
-                <p>Sekcja przygotowana do przeniesienia treści ze starej strony.</p>
-              </div>
-            </div>
-          </section>
-        </>
-      )
+      return <About />
     }
 
     if (activeView === 'projects') {
@@ -84,61 +69,7 @@ function App() {
       )
     }
 
-    return (
-      <>
-        <section id="o-mnie-zajawka" className="bento-section">
-          <div className="bento-grid-hero">
-            <div className="bento-card hero-intro">
-              <h2>
-                Cześć, jestem Piotr. Tworzę nowoczesne aplikacje webowe i strony
-                internetowe.
-              </h2>
-              <p>
-                Strona główna przygotowana w układzie Bento Grid z przełączaniem
-                widoków opartym o stan React.
-              </p>
-            </div>
-            <div className="bento-card hero-skills">
-              <h3>Główne technologie</h3>
-              <div className="skills-pills">
-                <span className="pill">React</span>
-                <span className="pill">JavaScript</span>
-                <span className="pill">CSS3</span>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="kontakt" className="bento-section">
-          <div className="bento-card contact-box">
-            <div className="contact-info">
-              <h2>Napisz do mnie</h2>
-              <p>Sekcja kontaktowa dostępna bezpośrednio z nawigacji.</p>
-            </div>
-            <div className="contact-info">
-              <div className="contact-links">
-                <a
-                  href="mailto:piotr.piasko09@gmail.com"
-                  className="contact-link"
-                >
-                  <i className="fa-solid fa-envelope" aria-hidden="true"></i>{' '}
-                  piotr.piasko09@gmail.com
-                </a>
-                <a
-                  href="https://github.com/s4nd0"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="contact-link"
-                >
-                  <i className="fa-brands fa-github" aria-hidden="true"></i>{' '}
-                  github.com/s4nd0
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-      </>
-    )
+    return <Home onNavigate={handleNavigate} />
   }
 
   return (
