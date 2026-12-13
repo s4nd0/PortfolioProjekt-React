@@ -1,125 +1,13 @@
-<!DOCTYPE html>
-<html lang="pl">
-<head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="author" content="Piotr">
-	<meta name="description" content="Portfolio Piotr Piasko">
-	<meta name="keywords" content="portfolio, projekty, programowanie">
-
-	<title>Portfolio - Piotr Piasko</title>
-	<script>
-		if (localStorage.getItem('theme') === 'dark') {
-			document.documentElement.classList.add('dark-theme');
-		}
-	</script>
-	<link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="icon" href="favicon.ico" sizes="32x32">
-	<link rel="stylesheet" href="CSS/style.css">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-</head>
-<body>
-	<header class="main-header">
-        <h1 class="logo">
-            <a href="index.html" aria-label="Przejdź do strony głównej">Portfolio</a>
-        </h1>
-        
-        <nav class="nav-links" id="nav-links" aria-label="Główna nawigacja">
-            <a href="index.html">Strona główna</a>
-            <a href="o-mnie.html">O mnie</a>
-            <a href="projekty.html">Projekty</a>
-            <a href="#kontakt">Kontakt</a>
-        </nav>
-
-        <div class="header-actions">
-            <button id="theme-toggle" class="theme-toggle" aria-label="Zmień motyw kolorystyczny"><i id="theme-icon" class="fa-regular fa-sun"></i></button>
-            <button id="hamburger-btn" class="hamburger-btn" aria-label="Menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-        </div>
-    </header>
-
-	<main class="container">
-    <section id="o-mnie-zajawka" class="bento-section">
-        <div class="bento-grid-hero">
-            <div class="bento-card hero-intro">
-                <h2>Cześć, jestem Piotr. Tworzę nowoczesne aplikacje webowe i strony internetowe.</h2>
-                <p>Skupiam się na czystym kodzie, wydajności i praktycznych rozwiązaniach. Poza programowaniem interesuję się sprzętem komputerowym, drukiem 3D i nowoczesnymi technologiami.</p>
-                <div class="card-actions">
-                    <a href="o-mnie.html" class="btn btn-primary">Poznaj mnie bliżej &rarr;</a>
-                </div>
-            </div>
-
-            <div class="bento-card hero-skills">
-                <h3>Główne technologie</h3>
-                <p>Narzędzia i języki, z którymi regularnie pracuję:</p>
-                <div class="skills-pills">
-                    <span class="pill">HTML5 & CSS3</span>
-                    <span class="pill">JavaScript</span>
-					<span class="pill">TypeScript</span>
-                    <span class="pill">React / Next.js</span>
-                    <span class="pill">Tailwind CSS</span>
-                    <span class="pill">C / C++</span>
-					<span class="pill">Python</span>
-                    <span class="pill">SQL & Firebase</span>
-                    <span class="pill">Git</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="wyrozniony-projekt" class="bento-section">
-        <div class="section-header">
-            <h2>Ostatni projekt</h2>
-        </div>
-
-        <div class="bento-card featured-project">
-            <div class="project-image">
-                <img src="./images/projekt1.png" alt="Zrzut ekranu aplikacji treningowej">
-            </div>
-            <div class="project-info">
-                <span class="badge">Aplikacja Webowa</span>
-                <h3>Aplikacja do śledzenia treningów</h3>
-                <p>Autorski system pozwalający na zapisywanie postępów w treningu siłowym i kalistenice, dostosowany do potrzeb użytkowników, którzy chcą zwiększać swoje możliwości fizyczne. Umożliwia monitorowanie objętości treningowej oraz analizę wyników w czasie rzeczywistym. Projekt został postawiony na domenie <a href="https://bicepslog.pl/" target="_blank" rel="noopener noreferrer">bicepslog.pl</a>.</p>
-                <div class="skills-pills">
-                    <span class="pill">Next.js</span>
-                    <span class="pill">React</span>
-                    <span class="pill">Firebase</span>
-                </div>
-                <div class="card-actions">
-                    <a href="https://bicepslog.pl/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Zobacz projekt na żywo &nearr;</a>
-                </div>
-            </div>
-        </div>
-        <div class="center-action">
-            <a href="projekty.html" class="btn btn-outline">Więcej moich projektów &rarr;</a>
-        </div>
-    </section>
-
-    <section id="kontakt" class="bento-section">
-        <div class="bento-card contact-box">
-            <div class="contact-info">
-                <h2>Napisz do mnie</h2>
-                <p>Masz pytanie dotyczące moich projektów, chcesz nawiązać współpracę lub po prostu porozmawiać o technologii? Napisz do mnie na adres email lub bezpośrednio na GitHubie.</p>
-                
-            </div>
-			<div class="contact-info">
-				<div class="contact-links">
-                    <a href="mailto:piotr.piasko09@gmail.com" class="contact-link"><i class="fa-solid fa-envelope"></i> piotr.piasko09@gmail.com</a>
-                    <a href="https://github.com/s4nd0" target="_blank" rel="noopener noreferrer" class="contact-link"><i class="fa-brands fa-github"></i> github.com/s4nd0</a>
-                </div>
-			</div>
-        </div>
-		
-    </section>
-</main>
-
-	<footer>
-		<p>&copy; 2026 Piotr Piasko. Wszelkie prawa zastrzeżone.</p>
-	</footer>
-
-	<script src="JS/script.js"></script>
-</body>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vite-tmp</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
